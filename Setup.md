@@ -44,7 +44,7 @@ WARNING: `customclientid` cannot be null! You need a `customclientid` for Custom
 `app (string)` - EXACT name of the application (EXAMPLE: explorer.exe) [Caps Sensitive]
 `apptitle (string)` - The Title of the App to show in the Presence
 `appdesc (string)` - The Description of the App to show in the Presence
-`largeimagename (string)` - The name of the image to display [Caps Sensitive] [asset examples](https://drive.fortnite.lol/u/200Tigersbloxed/rpcassets.PNG)
+`largeimagename (string)` - The name of the image to display [Caps Sensitive] [asset examples](https://github.com/200Tigersbloxed/DesktopRPC/tree/master/images)
 `}`
 
 ### Custom App Fields
